@@ -1,6 +1,7 @@
 import NavBar from "../components/navbar/NavBar";
 import Footer from "../components/footer/Footer.jsx";
-import CardCountry from "../components/cardCountry/CardCountry.jsx";
+// import CardCountry from "../components/cardCountry/CardCountry.jsx";
+import ListCountry from "../components/listCountry/ListCountry.jsx"
 
 
 function HomePage () {
@@ -13,7 +14,7 @@ function HomePage () {
             </header>
             <main>
                 <h2>este será el main</h2>
-                <CardCountry />
+                <ListCountry />
             </main>
             <footer>
                 <Footer />
