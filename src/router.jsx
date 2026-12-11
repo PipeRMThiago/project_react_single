@@ -10,7 +10,12 @@ const router = createBrowserRouter([
     {
         path: "/favoritos",
         element: <Favoritos />
-    }
+    },
+    {
+        path: "/countries",
+        element: <h1>paises</h1>,
+    },
+
 ]);
 
 export default router;
