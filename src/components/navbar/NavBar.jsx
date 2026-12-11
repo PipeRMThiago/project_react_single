@@ -7,7 +7,7 @@ function NavBar() {
     return (
         <nav className="barraNavegacion">
 <NavLink to="/">
-    <img src="../../assets/img/tbp.webp" alt="Logo" />
+    <img src={logo} alt="Logo" />
 </NavLink>
             <ul>
                 <li>
