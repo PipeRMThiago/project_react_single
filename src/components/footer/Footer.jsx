@@ -1,19 +1,19 @@
+import styles from "./footer.module.css";
 
 function Footer() {
     return (
-        <nav className="pieDePagina">
-            <ul>
-                <li>
-                    <h2>pie de página</h2>
-                </li>
-                <li>
-                    <h2>pie de página</h2>
+        <footer className={styles.pieDePagina}>
+            <p>
+                Este proyecto ha sido desarrollado con React con fines
+                exclusivamente académicos y educativos.
+            </p>
 
-                </li>
-            </ul>
-        </nav>
-
-    )
-};
+            <p>
+                Realizado por Andrés Felipe Rincón Martínez para el
+                Bootcamp Full Stack 2026.
+            </p>
+        </footer>
+    );
+}
 
 export default Footer;

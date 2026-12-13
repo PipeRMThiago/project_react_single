@@ -1,0 +1,109 @@
+/* CONTENEDOR DE BOTONES */
+
+.pagination {
+    width: 88%;
+    margin: 2rem auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* BOTONES DE PAGINACIÓN */
+
+.prevPage,
+.nextPage {
+    padding: 0.75rem 1.5rem;
+
+    background-color: #3b82f6;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 0.5rem;
+
+    font-size: 1rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+.prevPage:hover,
+.nextPage:hover {
+    background-color: #1d4ed8;
+}
+
+/* CONTENEDOR DE TARJETAS */
+
+
+.listcountries {
+    width: 88%;
+    max-width: 1460px;
+    margin: 2rem auto;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 1.2rem;
+}
+
+.listcountries>* {
+    flex: 1 1 14rem;
+    max-width: 17rem;
+    min-width: 0;
+    height: 22rem;
+}
+
+/* TABLETS */
+
+@media (max-width: 64rem) {
+    .listcountries {
+        width: 92%;
+        gap: 1.25rem;
+    }
+
+    .listcountries>* {
+        flex-basis: 12rem;
+    }
+}
+
+/* MÓVILES */
+
+/* @media (max-width: 40rem) {
+    .listcountries {
+        width: 90%;
+        gap: 1rem;
+    }
+
+    .listcountries > * {
+        flex-basis: 100%;
+        max-width: 22rem;
+    }
+
+   
+}
+
+ */
+
+@media (max-width: 40rem) {
+    .listcountries {
+        width: 94%;
+        gap: 1.25rem;
+        align-items: flex-start;
+    }
+
+    .listcountries>* {
+        flex: 1 1 100%;
+        max-width: none;
+        height: auto;
+    }
+
+    .pagination {
+        width: 90%;
+        gap: 0.75rem;
+    }
+}

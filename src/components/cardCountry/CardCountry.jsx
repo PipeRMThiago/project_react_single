@@ -5,10 +5,11 @@ function CardCountry ({country}){
     return (
         <article className={styles.card}>
             <img src={country.flag.url_svg} alt="logo" />
-            <h2>titulo</h2>
-            <p>parrafo 1</p>
-            <p>parrafo 2</p>
-            <p>parrafo 3</p>
+            <h2>{country.names.official}</h2>
+            <p>Capital: {country.capitals?.[0]?.name || "Sin capital"}</p>
+            <p>Región: {country.region}</p>
+            <p>Lenguaje: {country.languages?.[0]?.name}</p>
+            <p>Móneda: {country.currencies?.[0]?.name}</p>
 
         </article>
     )
