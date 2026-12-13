@@ -1,5 +1,6 @@
 import useCountries from "../../hooks/useCountries.jsx";
 import CardCountry from "../cardCountry/CardCountry.jsx";
+import styles from "./ListCountry.module.css"
 
 
 
@@ -19,18 +20,34 @@ function ListCountry() {
     if (countries.length > 0) {
         return (
             <>
-                <div>
-                    <button className="prevPage" onClick={prevPage}>Anterior</button>
-                    <button className="nextPage" onClick={nextPage}>Siguiente</button>
+                <div className={styles.pagination}>
+                    <button className={styles.prevPage} onClick={prevPage}>Anterior</button>
+                    <button className={styles.nextPage} onClick={nextPage}>Siguiente</button>
                 </div>
-                <section className="listcountries">
-                    {countries.map((country) => (
-                        <CardCountry country={country} key={country.names.official} />
-                    ))}
+                <section className={styles.listcountries}>
+                    {countries
+                        .filter((country) =>
+                            country.flag?.url_svg !== "" &&
+                            country.capitals?.length > 0
+                        )
+                        .map((country) => (
+                            <CardCountry
+                                key={country.cca3}
+                                country={country}
+                            />
+                        ))
+                    }
                 </section>
+                                <div className={styles.pagination}>
+                    <button className={styles.prevPage} onClick={prevPage}>Anterior</button>
+                    <button className={styles.nextPage} onClick={nextPage}>Siguiente</button>
+                </div>
+
             </>
         )
     }
 }
 
 export default ListCountry;
+
+

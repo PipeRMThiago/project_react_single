@@ -1,0 +1,25 @@
+
+.pieDePagina {
+    width: 100%;
+    padding: 1.75rem 6%;
+
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+
+    background-color: #f3f5f7;
+    color: #2563eb;
+
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.pieDePagina p {
+    margin: 0;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    font-weight: bold;
+}
+

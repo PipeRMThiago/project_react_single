@@ -9,16 +9,13 @@ function HomePage () {
         <>
 
             <header>
-                <h1>Home</h1>
                 <NavBar />
             </header>
             <main>
-                <h2>este será el main</h2>
                 <ListCountry />
             </main>
             <footer>
                 <Footer />
-                <h2>footer</h2>
             </footer>
             
 
