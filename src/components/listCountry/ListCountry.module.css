@@ -1,0 +1,162 @@
+/* CONTENEDOR DE BOTONES */
+
+.pagination {
+    width: 88%;
+    margin: 2rem auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* BOTONES DE PAGINACIÓN */
+
+.prevPage,
+.nextPage {
+    padding: 0.75rem 1.5rem;
+
+    background-color: #3b82f6;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 0.5rem;
+
+    font-size: 1rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+.prevPage:hover,
+.nextPage:hover {
+    background-color: #1d4ed8;
+}
+
+/* CONTENEDOR DE TARJETAS */
+
+
+.listcountries {
+    width: 88%;
+    max-width: 1460px;
+    margin: 2rem auto;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 1.2rem;
+}
+
+.listcountries>* {
+    flex: 1 1 14rem;
+    max-width: 17rem;
+    min-width: 0;
+    height: 22rem;
+}
+
+.cargando {
+    width: 800px;
+    max-width: 92%;
+    margin: 0 auto;
+    color: rgb(255, 255, 255);
+    background-color: blue;
+    font-weight: 900;
+    font-size: 2rem;
+    text-align: center;
+    border-radius: 10px;
+    padding: 0.5rem 0;
+    margin-bottom: 5rem;
+}
+
+.volver {
+    position: fixed;
+    bottom: 10%;
+    right: 1.5%;
+
+}
+
+body {
+    background-image: url(../../assets/img/fondo-web.webp);
+}
+
+
+/* BUSCADOR */
+
+.searchContainer {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 25px auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+
+}
+
+.searchInput {
+    width: 100%;
+    max-width: 450px;
+    padding: 13px 18px;
+
+    font-size: 1rem;
+    font-family: inherit;
+    color: black;
+
+    background-color: #ffffff;
+
+    border: 3px solid #03357c;
+    border-radius: 12px;
+
+    outline: none;
+
+    box-shadow: 0 4px 18px rgba(23, 36, 58, 0.07);
+
+    transition: all 0.25s ease;
+
+}
+
+.searchInput::placeholder {
+    color: #154e4a;
+    opacity: 1;
+    font-weight: 700;
+}
+.searchInput:focus {
+    border-color: #278c83;
+    box-shadow: 0 0 0 3px rgba(39, 140, 131, 0.15);
+}
+
+/* TABLETS */
+
+@media (max-width: 64rem) {
+    .listcountries {
+        width: 92%;
+        gap: 1.25rem;
+    }
+
+    .listcountries>* {
+        flex-basis: 12rem;
+    }
+}
+
+
+@media (max-width: 40rem) {
+    .listcountries {
+        width: 94%;
+        gap: 1.25rem;
+        align-items: flex-start;
+    }
+
+    .listcountries>* {
+        flex: 1 1 100%;
+        max-width: none;
+        height: auto;
+    }
+
+    .pagination {
+        width: 90%;
+        gap: 0.75rem;
+    }
+}
