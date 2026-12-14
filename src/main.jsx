@@ -3,9 +3,14 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import { RouterProvider } from 'react-router'
 import router from './router.jsx'
+import { FavoritesProvider } from './context/FavoritesContext.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    <FavoritesProvider >
     <RouterProvider router={router} />
+    </FavoritesProvider>
   </StrictMode>,
 )
+
+
