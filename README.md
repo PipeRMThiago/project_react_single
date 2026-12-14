@@ -10,6 +10,7 @@ Aplicación web hecha con React para consultar información de los países del m
 - Favoritos guardados en `localStorage`.
 - Rutas de inicio (`/`) y favoritos (`/favoritos`).
 - Diseño adaptable a distintos tamaños de pantalla.
+- Modo responsive
 
 ## Tecnologías
 
