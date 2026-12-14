@@ -9,7 +9,7 @@ function ListCountry() {
 
     if (loading) {
         return (
-            <p>Se están cargando los datos</p>
+            <p className={styles.cargando}>La lista se está cargando desde la Patagonia</p>
         )
     }
     if (error) {
