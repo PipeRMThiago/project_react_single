@@ -69,7 +69,21 @@
     text-align: center;
     border-radius: 10px;
     padding: 0.5rem 0;
+    margin-bottom: 5rem;
 }
+
+.volver {
+position: fixed;
+bottom: 10%;
+right: 1.5%;
+
+}
+
+body {
+    background-image: url(../../assets/img/fondo-web.webp);
+}
+
+
 
 /* TABLETS */
 

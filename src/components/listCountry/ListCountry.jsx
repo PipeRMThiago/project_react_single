@@ -1,6 +1,7 @@
 import useCountries from "../../hooks/useCountries.jsx";
 import CardCountry from "../cardCountry/CardCountry.jsx";
 import styles from "./ListCountry.module.css"
+import { ArrowBigUpDash } from "lucide-react";
 
 
 
@@ -38,9 +39,13 @@ function ListCountry() {
                         ))
                     }
                 </section>
-                                <div className={styles.pagination}>
+                <div className={styles.pagination}>
                     <button className={styles.prevPage} onClick={prevPage}>Anterior</button>
                     <button className={styles.nextPage} onClick={nextPage}>Siguiente</button>
+
+                    <a href="#top" className={styles.volver}>
+                        <ArrowBigUpDash size={35} />
+                    </a>
                 </div>
 
             </>
@@ -49,5 +54,4 @@ function ListCountry() {
 }
 
 export default ListCountry;
-
 
