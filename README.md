@@ -6,6 +6,7 @@ Aplicación web hecha con React para consultar información de los países del m
 
 - Listado de países en tarjetas: bandera, nombre oficial, capital, región, idioma y moneda.
 - Buscador por nombre oficial dentro de la página cargada.
+- Filtrado de los países por región
 - Paginación de 100 en 100.
 - Favoritos guardados en `localStorage`.
 - Rutas de inicio (`/`) y favoritos (`/favoritos`).
